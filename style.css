@@ -1,0 +1,54 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+}
+
+header{
+background: #eeacd3;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+section{
+padding:20px;
+}
+
+footer{
+background:#e090c2;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+.images {
+    margin: 15px;
+     width: 300px;
+}
+
+
+
+
+@media (max-width:600px){
+
+header{
+font-size:18px;
+}
+
+nav a{
+display:block;
+margin:5px;
+}
+
+section{
+background:lightblue;
+}
+
+}
